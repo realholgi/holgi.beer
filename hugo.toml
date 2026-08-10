@@ -18,6 +18,12 @@ pagination.pagerSize = 10
     url = "/sude/"
     weight = 2
 
+  [[menu.main]]
+    identifier = "tags"
+    name = "Tags"
+    url = "/tags/"
+    weight = 3
+
   # [[menu.main]]
   #   identifier = "gallerie"
   #   name = "Gallerie"
