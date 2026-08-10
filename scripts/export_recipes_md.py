@@ -2,6 +2,7 @@
 """Export recent Kleiner Brauhelfer brews as Hugo Markdown and BeerXML."""
 
 import argparse
+import json
 import os
 import re
 import sqlite3
@@ -70,6 +71,14 @@ def format_date(value):
     except (TypeError, ValueError):
         return str(value)
 
+
+def front_matter_date(value):
+    if not present(value):
+        return None
+    try:
+        return datetime.fromisoformat(str(value)).date().isoformat()
+    except (TypeError, ValueError):
+        return None
 
 def format_detail_value(key, value, is_sud=False):
     timestamp_fields = ("datum", "zeitstempel", "erstellt", "gespeichert", "reifungstart")
@@ -282,7 +291,7 @@ def render_overview(columns, recipes, table_is_sud):
             value = format_date(recipe[column]) if column.lower() == "braudatum" else recipe[column]
             rendered = markdown_text(value) if present(value) else ""
             if table_is_sud and column.lower() == "sudname" and present(value):
-                rendered = f"[{rendered}](sude/{basename}.md)"
+                rendered = f"[{rendered}](./{basename}/)"
             row.append(rendered)
         lines.append("| " + " | ".join(row) + " |")
     return "\n".join(lines) + "\n"
@@ -359,8 +368,7 @@ def render_compact_section(label, rows):
 
 def render_detail(sud, children, basename):
     name = sud["Sudname"] or f"Sud {sud['Sudnummer']}"
-    number = row_value(sud, "Sudnummer")
-    heading = f"#{number}: {name}" if present(number) else name
+    brew_date = front_matter_date(row_value(sud, "Braudatum"))
     excluded_sud_fields = {
         "ID",
         "Sudname",
@@ -388,7 +396,16 @@ def render_detail(sud, children, basename):
         if row_value(sud, field) == 0:
             excluded_sud_fields.add(field)
     deferred_html_fields = {"Kommentar", "BemerkungAbfuellen"}
-    lines = [f"# {markdown_text(heading)}", "", f"[BeerXML herunterladen]({basename}.xml)", ""]
+    lines = [
+        "---",
+        f"title: {json.dumps(str(name), ensure_ascii=False)}",
+        *( [f"date: {brew_date}"] if brew_date else [] ),
+        'tags: [ "sud" ]',
+        "---",
+        "",
+        f"[BeerXML herunterladen]({basename}.xml)",
+        "",
+    ]
     lines.extend(
         render_field_list(
             sud,
@@ -642,6 +659,9 @@ def main():
             if table_is_sud:
                 details_dir = inside(root, root / "sude")
                 details_dir.mkdir(exist_ok=True)
+                for legacy_path in details_dir.glob("sud-*"):
+                    if legacy_path.is_file() and legacy_path.suffix in {".md", ".xml"}:
+                        legacy_path.unlink()
                 hop_catalog = load_hop_catalog(connection)
                 for selected in recipes:
                     sud = connection.execute("SELECT * FROM \"Sud\" WHERE \"ID\" = ?", (selected["ID"],)).fetchone()
@@ -649,8 +669,10 @@ def main():
                         continue
                     basename = safe_basename(sud["ID"], sud["Sudnummer"])
                     children = load_children(connection, sud["ID"])
-                    atomic_write(inside(root, details_dir / f"{basename}.md"), render_detail(sud, children, basename).encode("utf-8"))
-                    atomic_write(inside(root, details_dir / f"{basename}.xml"), render_beerxml(sud, children, hop_catalog))
+                    detail_bundle_dir = inside(root, details_dir / basename)
+                    detail_bundle_dir.mkdir(exist_ok=True)
+                    atomic_write(inside(root, detail_bundle_dir / "index.md"), render_detail(sud, children, basename).encode("utf-8"))
+                    atomic_write(inside(root, detail_bundle_dir / f"{basename}.xml"), render_beerxml(sud, children, hop_catalog))
     except (OSError, sqlite3.Error, ValueError) as error:
         parser.error(str(error))
 
