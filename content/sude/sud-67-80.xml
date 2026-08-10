@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<RECIPES>
+  <RECIPE>
+    <VERSION>1</VERSION>
+    <NAME>Gurkis Return</NAME>
+    <TYPE>All Grain</TYPE>
+    <BREWER>kleiner-brauhelfer-2</BREWER>
+    <BATCH_SIZE>20.0</BATCH_SIZE>
+    <BOIL_SIZE>26.0</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>60.0</EFFICIENCY>
+    <STYLE>
+      <VERSION>1</VERSION>
+      <NAME>Special</NAME>
+      <CATEGORY>Special</CATEGORY>
+      <CATEGORY_NUMBER>0</CATEGORY_NUMBER>
+      <IBU_MIN>18.0</IBU_MIN>
+      <IBU_MAX>18.0</IBU_MAX>
+      <COLOR_MIN>3.6250000000000004</COLOR_MIN>
+      <COLOR_MAX>3.6250000000000004</COLOR_MAX>
+      <CARB_MIN>5.0</CARB_MIN>
+      <CARB_MAX>5.0</CARB_MAX>
+    </STYLE>
+    <HOPS>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Hallertauer Tradition</NAME>
+        <ALPHA>4.8</ALPHA>
+        <AMOUNT>0.023265969403460537</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>90</TIME>
+        <TYPE>Bittering</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Perle</NAME>
+        <ALPHA>6.3</ALPHA>
+        <AMOUNT>0.02147627944934819</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Weizenmalz hell </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>1.9802378956611983</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>2.061855670103093</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Pilsener Malz </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>1.9802378956611983</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>1.5463917525773196</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Münchner Malz II</NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>0.20844609428012617</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>12.88659793814433</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <VERSION>1</VERSION>
+        <NAME>Danstar London ESB</NAME>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <AMOUNT>0</AMOUNT>
+      </YEAST>
+      <YEAST>
+        <VERSION>1</VERSION>
+        <NAME>Fermentis  SAFALE S-04</NAME>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <AMOUNT>0</AMOUNT>
+      </YEAST>
+      <YEAST>
+        <VERSION>1</VERSION>
+        <NAME>Danstar Nothingham Ale</NAME>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <AMOUNT>0</AMOUNT>
+      </YEAST>
+      <YEAST>
+        <VERSION>1</VERSION>
+        <NAME>M29 Mangrove Jacks - French Saison</NAME>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <AMOUNT>0</AMOUNT>
+      </YEAST>
+    </YEASTS>
+    <WATERS>
+      <WATER>
+        <VERSION>1</VERSION>
+        <NAME>Karlsruhe</NAME>
+        <AMOUNT>29.40216501017842</AMOUNT>
+        <CALCIUM>0</CALCIUM>
+        <BICARBONATE>0</BICARBONATE>
+        <SULFATE>0</SULFATE>
+        <CHLORIDE>0</CHLORIDE>
+        <SODIUM>0</SODIUM>
+        <MAGNESIUM>0</MAGNESIUM>
+      </WATER>
+    </WATERS>
+    <MASH>
+      <VERSION>1</VERSION>
+      <NAME>Temperatur</NAME>
+      <GRAIN_TEMP>0.0</GRAIN_TEMP>
+      <MASH_STEPS>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Einmaischen</NAME>
+          <TYPE>Infusion</TYPE>
+          <STEP_TEMP>67.0</STEP_TEMP>
+          <STEP_TIME>0</STEP_TIME>
+          <INFUSE_AMOUNT>27.51488444497666</INFUSE_AMOUNT>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Kombirast (66°-69°)</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>67.0</STEP_TEMP>
+          <STEP_TIME>60</STEP_TIME>
+        </MASH_STEP>
+      </MASH_STEPS>
+    </MASH>
+  </RECIPE>
+</RECIPES>

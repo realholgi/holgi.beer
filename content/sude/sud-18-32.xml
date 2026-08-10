@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<RECIPES>
+  <RECIPE>
+    <VERSION>1</VERSION>
+    <NAME>Firefly ESB</NAME>
+    <TYPE>All Grain</TYPE>
+    <BREWER>kleiner-brauhelfer-2</BREWER>
+    <BATCH_SIZE>10.0</BATCH_SIZE>
+    <BOIL_SIZE>13.0</BOIL_SIZE>
+    <BOIL_TIME>90</BOIL_TIME>
+    <EFFICIENCY>60.0</EFFICIENCY>
+    <STYLE>
+      <VERSION>1</VERSION>
+      <NAME>Special</NAME>
+      <CATEGORY>Special</CATEGORY>
+      <CATEGORY_NUMBER>0</CATEGORY_NUMBER>
+      <IBU_MIN>42.0</IBU_MIN>
+      <IBU_MAX>42.0</IBU_MAX>
+      <COLOR_MIN>13.917525773195877</COLOR_MIN>
+      <COLOR_MAX>13.917525773195877</COLOR_MAX>
+      <CARB_MIN>4.0</CARB_MIN>
+      <CARB_MAX>4.0</CARB_MAX>
+    </STYLE>
+    <HOPS>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Target</NAME>
+        <ALPHA>10.5</ALPHA>
+        <AMOUNT>0.013009999999999999</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+        <TYPE>Bittering</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>East Kent Golding</NAME>
+        <ALPHA>5.7</ALPHA>
+        <AMOUNT>0.01065</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>15</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>East Kent Golding</NAME>
+        <ALPHA>5.7</ALPHA>
+        <AMOUNT>0.015</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>0</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Leaf</FORM>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Pilsener Malz </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>1.175</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>1.5463917525773196</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Wiener Malz </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>0.784</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>4.123711340206186</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Caramalz dunkel</NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>0.245</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>61.855670103092784</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Maisflocken</NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>0.245</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>0.5154639175257733</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <VERSION>1</VERSION>
+        <NAME>M79 Mangrove Jacks - BURTON UNION ALE</NAME>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <AMOUNT>0</AMOUNT>
+      </YEAST>
+    </YEASTS>
+    <MISCS>
+      <MISC>
+        <VERSION>1</VERSION>
+        <NAME>Irish Moos</NAME>
+        <TYPE>Other</TYPE>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+        <AMOUNT>0.0</AMOUNT>
+        <AMOUNT_IS_WEIGHT>TRUE</AMOUNT_IS_WEIGHT>
+      </MISC>
+    </MISCS>
+    <WATERS>
+      <WATER>
+        <VERSION>1</VERSION>
+        <NAME>Karlsruhe</NAME>
+        <AMOUNT>16.6</AMOUNT>
+        <CALCIUM>0</CALCIUM>
+        <BICARBONATE>0</BICARBONATE>
+        <SULFATE>0</SULFATE>
+        <CHLORIDE>0</CHLORIDE>
+        <SODIUM>0</SODIUM>
+        <MAGNESIUM>0</MAGNESIUM>
+      </WATER>
+    </WATERS>
+    <MASH>
+      <VERSION>1</VERSION>
+      <NAME>Temperatur</NAME>
+      <GRAIN_TEMP>0.0</GRAIN_TEMP>
+      <MASH_STEPS>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Einmaischen</NAME>
+          <TYPE>Infusion</TYPE>
+          <STEP_TEMP>67.0</STEP_TEMP>
+          <STEP_TIME>0</STEP_TIME>
+          <INFUSE_AMOUNT>8.57</INFUSE_AMOUNT>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Kombirast (66°-69°)</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>67.0</STEP_TEMP>
+          <STEP_TIME>60</STEP_TIME>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Abmaischen (78°)</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>76.0</STEP_TEMP>
+          <STEP_TIME>5</STEP_TIME>
+        </MASH_STEP>
+      </MASH_STEPS>
+    </MASH>
+  </RECIPE>
+</RECIPES>

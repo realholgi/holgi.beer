@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='utf-8'?>
+<RECIPES>
+  <RECIPE>
+    <VERSION>1</VERSION>
+    <NAME>Springtime in Amarillo #2</NAME>
+    <TYPE>All Grain</TYPE>
+    <BREWER>kleiner-brauhelfer-2</BREWER>
+    <BATCH_SIZE>20.0</BATCH_SIZE>
+    <BOIL_SIZE>24.0</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>55.0</EFFICIENCY>
+    <STYLE>
+      <VERSION>1</VERSION>
+      <NAME>Saison</NAME>
+      <CATEGORY>Saison</CATEGORY>
+      <CATEGORY_NUMBER>0</CATEGORY_NUMBER>
+      <IBU_MIN>43.0</IBU_MIN>
+      <IBU_MAX>43.0</IBU_MAX>
+      <COLOR_MIN>7.916649484536083</COLOR_MIN>
+      <COLOR_MAX>7.916649484536083</COLOR_MAX>
+      <CARB_MIN>5.0</CARB_MIN>
+      <CARB_MAX>5.0</CARB_MAX>
+    </STYLE>
+    <HOPS>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Amarillo</NAME>
+        <ALPHA>6.1</ALPHA>
+        <AMOUNT>0.03150969572604163</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>55</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>El Dorado</NAME>
+        <ALPHA>11.0</ALPHA>
+        <AMOUNT>0.01875577126550097</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>20</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Amarillo</NAME>
+        <ALPHA>6.2</ALPHA>
+        <AMOUNT>0.024757618070461278</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Pale Ale Malz </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>3.5935413261056013</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>3.6082474226804124</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Weizenmalz hell </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>1.4481435194753915</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>2.061855670103093</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Melanoidinmalz </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>0.32180967099453145</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>36.08247422680412</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <VERSION>1</VERSION>
+        <NAME>Fermentum Mobile FM21 Season’s greetings</NAME>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <AMOUNT>0</AMOUNT>
+      </YEAST>
+    </YEASTS>
+    <WATERS>
+      <WATER>
+        <VERSION>1</VERSION>
+        <NAME>Karlsruhe</NAME>
+        <AMOUNT>28.148954735912504</AMOUNT>
+        <CALCIUM>0</CALCIUM>
+        <BICARBONATE>0</BICARBONATE>
+        <SULFATE>0</SULFATE>
+        <CHLORIDE>0</CHLORIDE>
+        <SODIUM>0</SODIUM>
+        <MAGNESIUM>0</MAGNESIUM>
+      </WATER>
+    </WATERS>
+    <MASH>
+      <VERSION>1</VERSION>
+      <NAME>Temperatur</NAME>
+      <GRAIN_TEMP>20.0</GRAIN_TEMP>
+      <MASH_STEPS>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Einmaischen</NAME>
+          <TYPE>Infusion</TYPE>
+          <STEP_TEMP>65.0</STEP_TEMP>
+          <STEP_TIME>2</STEP_TIME>
+          <INFUSE_AMOUNT>26.281123131220074</INFUSE_AMOUNT>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Kombirast (66°-69°)</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>65.0</STEP_TEMP>
+          <STEP_TIME>60</STEP_TIME>
+        </MASH_STEP>
+      </MASH_STEPS>
+    </MASH>
+  </RECIPE>
+</RECIPES>

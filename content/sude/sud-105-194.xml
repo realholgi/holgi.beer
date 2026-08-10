@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<RECIPES>
+  <RECIPE>
+    <VERSION>1</VERSION>
+    <NAME>Gelato Extreme Violett</NAME>
+    <TYPE>All Grain</TYPE>
+    <BREWER>kleiner-brauhelfer-2</BREWER>
+    <BATCH_SIZE>8.0</BATCH_SIZE>
+    <BOIL_SIZE>8.576868940515</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>60.0</EFFICIENCY>
+    <STYLE>
+      <VERSION>1</VERSION>
+      <NAME>Special</NAME>
+      <CATEGORY>Special</CATEGORY>
+      <CATEGORY_NUMBER>0</CATEGORY_NUMBER>
+      <IBU_MIN>26.0</IBU_MIN>
+      <IBU_MAX>26.0</IBU_MAX>
+      <COLOR_MIN>0.0</COLOR_MIN>
+      <COLOR_MAX>0.0</COLOR_MAX>
+      <CARB_MIN>5.0</CARB_MIN>
+      <CARB_MAX>5.0</CARB_MAX>
+    </STYLE>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Basisbier</NAME>
+        <TYPE>Adjunct</TYPE>
+        <AMOUNT>4.0</AMOUNT>
+        <YIELD>10.0</YIELD>
+        <COLOR>0.0</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <WATERS>
+      <WATER>
+        <VERSION>1</VERSION>
+        <NAME>Karlsruhe Mischbettharz entsalzt (45uS)</NAME>
+        <AMOUNT>7.7956793602344385</AMOUNT>
+        <CALCIUM>0</CALCIUM>
+        <BICARBONATE>0</BICARBONATE>
+        <SULFATE>0</SULFATE>
+        <CHLORIDE>0</CHLORIDE>
+        <SODIUM>0</SODIUM>
+        <MAGNESIUM>0</MAGNESIUM>
+      </WATER>
+    </WATERS>
+  </RECIPE>
+</RECIPES>

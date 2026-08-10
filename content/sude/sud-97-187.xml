@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<RECIPES>
+  <RECIPE>
+    <VERSION>1</VERSION>
+    <NAME>Altbier</NAME>
+    <TYPE>All Grain</TYPE>
+    <BREWER>kleiner-brauhelfer-2</BREWER>
+    <BATCH_SIZE>20.0</BATCH_SIZE>
+    <BOIL_SIZE>24.500000000000004</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>55.0</EFFICIENCY>
+    <STYLE>
+      <VERSION>1</VERSION>
+      <NAME>Alt</NAME>
+      <CATEGORY>Alt</CATEGORY>
+      <CATEGORY_NUMBER>0</CATEGORY_NUMBER>
+      <IBU_MIN>40.0</IBU_MIN>
+      <IBU_MAX>40.0</IBU_MAX>
+      <COLOR_MIN>21.085051546391753</COLOR_MIN>
+      <COLOR_MAX>21.085051546391753</COLOR_MAX>
+      <CARB_MIN>5.0</CARB_MIN>
+      <CARB_MAX>5.0</CARB_MAX>
+    </STYLE>
+    <HOPS>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Perle</NAME>
+        <ALPHA>5.4</ALPHA>
+        <AMOUNT>0.020154245725498038</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>60</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Sterling</NAME>
+        <ALPHA>6.2</ALPHA>
+        <AMOUNT>0.026872327633997384</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>60</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Hallertauer Mittelfrüher</NAME>
+        <ALPHA>4.8</ALPHA>
+        <AMOUNT>0.020154245725498038</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Münchner Malz II</NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>2.5068356432604206</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>12.88659793814433</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Pilsener Malz </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>2.411575888816525</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>2.061855670103093</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Röstmalz Spezial Typ I</NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>0.095259754443896</AMOUNT>
+        <YIELD>1.025</YIELD>
+        <COLOR>463.9175257731959</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <VERSION>1</VERSION>
+        <NAME>GOZDAWA Old German Altbier 9</NAME>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <AMOUNT>0</AMOUNT>
+      </YEAST>
+    </YEASTS>
+    <WATERS>
+      <WATER>
+        <VERSION>1</VERSION>
+        <NAME>Karlsruhe</NAME>
+        <AMOUNT>28.813124435060008</AMOUNT>
+        <CALCIUM>0</CALCIUM>
+        <BICARBONATE>0</BICARBONATE>
+        <SULFATE>0</SULFATE>
+        <CHLORIDE>0</CHLORIDE>
+        <SODIUM>0</SODIUM>
+        <MAGNESIUM>0</MAGNESIUM>
+      </WATER>
+    </WATERS>
+    <MASH>
+      <VERSION>1</VERSION>
+      <NAME>Temperatur</NAME>
+      <GRAIN_TEMP>20.0</GRAIN_TEMP>
+      <MASH_STEPS>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Einmaischen</NAME>
+          <TYPE>Infusion</TYPE>
+          <STEP_TEMP>57.0</STEP_TEMP>
+          <STEP_TIME>5</STEP_TIME>
+          <INFUSE_AMOUNT>25.068356432604205</INFUSE_AMOUNT>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>1. Rast</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>55.0</STEP_TEMP>
+          <STEP_TIME>10</STEP_TIME>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>2. Rast</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>64.0</STEP_TEMP>
+          <STEP_TIME>60</STEP_TIME>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>3. Rast</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>72.0</STEP_TEMP>
+          <STEP_TIME>20</STEP_TIME>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Abmaischen</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>75.0</STEP_TEMP>
+          <STEP_TIME>1</STEP_TIME>
+        </MASH_STEP>
+      </MASH_STEPS>
+    </MASH>
+  </RECIPE>
+</RECIPES>

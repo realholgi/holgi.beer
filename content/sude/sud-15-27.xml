@@ -1,0 +1,144 @@
+<?xml version='1.0' encoding='utf-8'?>
+<RECIPES>
+  <RECIPE>
+    <VERSION>1</VERSION>
+    <NAME>SNPA (Sierrea Nevada Pale Ale)</NAME>
+    <TYPE>All Grain</TYPE>
+    <BREWER>kleiner-brauhelfer-2</BREWER>
+    <BATCH_SIZE>40.0</BATCH_SIZE>
+    <BOIL_SIZE>43.0</BOIL_SIZE>
+    <BOIL_TIME>70</BOIL_TIME>
+    <EFFICIENCY>60.0</EFFICIENCY>
+    <STYLE>
+      <VERSION>1</VERSION>
+      <NAME>Pale Ale</NAME>
+      <CATEGORY>Pale Ale</CATEGORY>
+      <CATEGORY_NUMBER>0</CATEGORY_NUMBER>
+      <IBU_MIN>37.0</IBU_MIN>
+      <IBU_MAX>37.0</IBU_MAX>
+      <COLOR_MIN>10.154639175257731</COLOR_MIN>
+      <COLOR_MAX>10.154639175257731</COLOR_MAX>
+      <CARB_MIN>5.0</CARB_MIN>
+      <CARB_MAX>5.0</CARB_MAX>
+    </STYLE>
+    <HOPS>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Hallertauer Magnum</NAME>
+        <ALPHA>13.8</ALPHA>
+        <AMOUNT>0.01573</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>60</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Centennial</NAME>
+        <ALPHA>9.5</ALPHA>
+        <AMOUNT>0.026969999999999997</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Cascade</NAME>
+        <ALPHA>7.6</ALPHA>
+        <AMOUNT>0.02247</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>10</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Cascade</NAME>
+        <ALPHA>7.6</ALPHA>
+        <AMOUNT>0.047200000000000006</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Pilsener Malz </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>8.049</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>1.5463917525773196</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Caramalz dunkel</NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>0.823</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>61.855670103092784</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Sauermalz </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>0.274</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>2.577319587628866</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <VERSION>1</VERSION>
+        <NAME>Fermentis SAFALE US-05</NAME>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <AMOUNT>0</AMOUNT>
+      </YEAST>
+    </YEASTS>
+    <WATERS>
+      <WATER>
+        <VERSION>1</VERSION>
+        <NAME>Karlsruhe</NAME>
+        <AMOUNT>53.32</AMOUNT>
+        <CALCIUM>0</CALCIUM>
+        <BICARBONATE>0</BICARBONATE>
+        <SULFATE>0</SULFATE>
+        <CHLORIDE>0</CHLORIDE>
+        <SODIUM>0</SODIUM>
+        <MAGNESIUM>0</MAGNESIUM>
+      </WATER>
+    </WATERS>
+    <MASH>
+      <VERSION>1</VERSION>
+      <NAME>Temperatur</NAME>
+      <GRAIN_TEMP>0.0</GRAIN_TEMP>
+      <MASH_STEPS>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Einmaischen</NAME>
+          <TYPE>Infusion</TYPE>
+          <STEP_TEMP>67.0</STEP_TEMP>
+          <STEP_TIME>0</STEP_TIME>
+          <INFUSE_AMOUNT>32.93</INFUSE_AMOUNT>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Kombirast (66°-69°)</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>67.0</STEP_TEMP>
+          <STEP_TIME>60</STEP_TIME>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Abmaischen (78°)</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>78.0</STEP_TEMP>
+          <STEP_TIME>10</STEP_TIME>
+        </MASH_STEP>
+      </MASH_STEPS>
+    </MASH>
+  </RECIPE>
+</RECIPES>

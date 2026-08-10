@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<RECIPES>
+  <RECIPE>
+    <VERSION>1</VERSION>
+    <NAME>Freshhop Helles</NAME>
+    <TYPE>All Grain</TYPE>
+    <BREWER>kleiner-brauhelfer-2</BREWER>
+    <BATCH_SIZE>26.0</BATCH_SIZE>
+    <BOIL_SIZE>29.0</BOIL_SIZE>
+    <BOIL_TIME>60</BOIL_TIME>
+    <EFFICIENCY>60.0</EFFICIENCY>
+    <STYLE>
+      <VERSION>1</VERSION>
+      <NAME>Helles</NAME>
+      <CATEGORY>Helles</CATEGORY>
+      <CATEGORY_NUMBER>0</CATEGORY_NUMBER>
+      <IBU_MIN>19.0</IBU_MIN>
+      <IBU_MAX>19.0</IBU_MAX>
+      <COLOR_MIN>5.567010309278351</COLOR_MIN>
+      <COLOR_MAX>5.567010309278351</COLOR_MAX>
+      <CARB_MIN>4.8</CARB_MIN>
+      <CARB_MAX>4.8</CARB_MAX>
+    </STYLE>
+    <HOPS>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Hallertauer Bitter</NAME>
+        <ALPHA>2.9</ALPHA>
+        <AMOUNT>0.01473</AMOUNT>
+        <USE>First Wort</USE>
+        <TIME>60</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Northern Brewer</NAME>
+        <ALPHA>2.7</ALPHA>
+        <AMOUNT>0.03315</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>30</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Frischhopfen</NAME>
+        <ALPHA>19.0</ALPHA>
+        <AMOUNT>0.02578</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Pilsener Malz </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>5.165</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>1.8041237113402062</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Münchner Malz II</NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>0.574</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>12.88659793814433</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <VERSION>1</VERSION>
+        <NAME>Vogelhefe</NAME>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <AMOUNT>0</AMOUNT>
+      </YEAST>
+    </YEASTS>
+    <WATERS>
+      <WATER>
+        <VERSION>1</VERSION>
+        <NAME>Karlsruhe</NAME>
+        <AMOUNT>36.41</AMOUNT>
+        <CALCIUM>0</CALCIUM>
+        <BICARBONATE>0</BICARBONATE>
+        <SULFATE>0</SULFATE>
+        <CHLORIDE>0</CHLORIDE>
+        <SODIUM>0</SODIUM>
+        <MAGNESIUM>0</MAGNESIUM>
+      </WATER>
+    </WATERS>
+    <MASH>
+      <VERSION>1</VERSION>
+      <NAME>Temperatur</NAME>
+      <GRAIN_TEMP>0.0</GRAIN_TEMP>
+      <MASH_STEPS>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Einmaischen</NAME>
+          <TYPE>Infusion</TYPE>
+          <STEP_TEMP>63.0</STEP_TEMP>
+          <STEP_TIME>0</STEP_TIME>
+          <INFUSE_AMOUNT>26.97</INFUSE_AMOUNT>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Maltoserast (60°-65°)</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>63.0</STEP_TEMP>
+          <STEP_TIME>35</STEP_TIME>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Verzuckerung (70°-75°)</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>71.0</STEP_TEMP>
+          <STEP_TIME>30</STEP_TIME>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Abmaischen (78°)</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>78.0</STEP_TEMP>
+          <STEP_TIME>10</STEP_TIME>
+        </MASH_STEP>
+      </MASH_STEPS>
+    </MASH>
+  </RECIPE>
+</RECIPES>

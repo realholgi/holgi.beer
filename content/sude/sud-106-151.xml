@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='utf-8'?>
+<RECIPES>
+  <RECIPE>
+    <VERSION>1</VERSION>
+    <NAME>Zero Day Session IPA</NAME>
+    <TYPE>All Grain</TYPE>
+    <BREWER>kleiner-brauhelfer-2</BREWER>
+    <BATCH_SIZE>25.0</BATCH_SIZE>
+    <BOIL_SIZE>27.8</BOIL_SIZE>
+    <BOIL_TIME>30</BOIL_TIME>
+    <EFFICIENCY>55.0</EFFICIENCY>
+    <STYLE>
+      <VERSION>1</VERSION>
+      <NAME>Pale Ale</NAME>
+      <CATEGORY>Pale Ale</CATEGORY>
+      <CATEGORY_NUMBER>0</CATEGORY_NUMBER>
+      <IBU_MIN>15.0</IBU_MIN>
+      <IBU_MAX>15.0</IBU_MAX>
+      <COLOR_MIN>6.672680412371133</COLOR_MIN>
+      <COLOR_MAX>6.672680412371133</COLOR_MAX>
+      <CARB_MIN>5.0</CARB_MIN>
+      <CARB_MAX>5.0</CARB_MAX>
+    </STYLE>
+    <HOPS>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Motueka</NAME>
+        <ALPHA>8.3</ALPHA>
+        <AMOUNT>0.005076245094830921</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>20</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Talus</NAME>
+        <ALPHA>8.6</ALPHA>
+        <AMOUNT>0.005374298037617598</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Motueka</NAME>
+        <ALPHA>8.3</ALPHA>
+        <AMOUNT>0.022752505999616382</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Nelson Sauvin</NAME>
+        <ALPHA>10.7</ALPHA>
+        <AMOUNT>0.019442404877459712</AMOUNT>
+        <USE>Boil</USE>
+        <TIME>0</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Motueka</NAME>
+        <ALPHA>8.6</ALPHA>
+        <AMOUNT>0.052</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>10080</TIME>
+        <TYPE>Aroma</TYPE>
+        <FORM>Leaf</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Talus</NAME>
+        <ALPHA>8.6</ALPHA>
+        <AMOUNT>0.044199999999999996</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>10080</TIME>
+        <TYPE>Both</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+      <HOP>
+        <VERSION>1</VERSION>
+        <NAME>Nelson Sauvin</NAME>
+        <ALPHA>10.7</ALPHA>
+        <AMOUNT>0.039</AMOUNT>
+        <USE>Dry Hop</USE>
+        <TIME>10080</TIME>
+        <TYPE>Both</TYPE>
+        <FORM>Pellet</FORM>
+      </HOP>
+    </HOPS>
+    <FERMENTABLES>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Münchner Malz II</NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>1.9832810184799337</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>12.88659793814433</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Weizenmalz hell </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>1.1018227880444076</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>2.061855670103093</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>Hafermalz</NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>0.8814582304355261</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>2.061855670103093</COLOR>
+      </FERMENTABLE>
+      <FERMENTABLE>
+        <VERSION>1</VERSION>
+        <NAME>CARAPILS® </NAME>
+        <TYPE>Grain</TYPE>
+        <AMOUNT>0.44072911521776303</AMOUNT>
+        <YIELD>77</YIELD>
+        <COLOR>2.577319587628866</COLOR>
+      </FERMENTABLE>
+    </FERMENTABLES>
+    <YEASTS>
+      <YEAST>
+        <VERSION>1</VERSION>
+        <NAME>WHC Lab - Sweet Release</NAME>
+        <TYPE>Lager</TYPE>
+        <FORM>Dry</FORM>
+        <AMOUNT>0</AMOUNT>
+      </YEAST>
+    </YEASTS>
+    <WATERS>
+      <WATER>
+        <VERSION>1</VERSION>
+        <NAME>Karlsruhe</NAME>
+        <AMOUNT>31.730999506090527</AMOUNT>
+        <CALCIUM>0</CALCIUM>
+        <BICARBONATE>0</BICARBONATE>
+        <SULFATE>0</SULFATE>
+        <CHLORIDE>0</CHLORIDE>
+        <SODIUM>0</SODIUM>
+        <MAGNESIUM>0</MAGNESIUM>
+      </WATER>
+    </WATERS>
+    <MASH>
+      <VERSION>1</VERSION>
+      <NAME>Temperatur</NAME>
+      <GRAIN_TEMP>0.0</GRAIN_TEMP>
+      <MASH_STEPS>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Einmaischen</NAME>
+          <TYPE>Infusion</TYPE>
+          <STEP_TEMP>70.0</STEP_TEMP>
+          <STEP_TIME>0</STEP_TIME>
+          <INFUSE_AMOUNT>29.528850719590128</INFUSE_AMOUNT>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>verzuckerung (70°-75°)</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>70.0</STEP_TEMP>
+          <STEP_TIME>60</STEP_TIME>
+        </MASH_STEP>
+        <MASH_STEP>
+          <VERSION>1</VERSION>
+          <NAME>Abmaischen</NAME>
+          <TYPE>Temperature</TYPE>
+          <STEP_TEMP>70.0</STEP_TEMP>
+          <STEP_TIME>0</STEP_TIME>
+        </MASH_STEP>
+      </MASH_STEPS>
+    </MASH>
+  </RECIPE>
+</RECIPES>
