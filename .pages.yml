@@ -1,0 +1,23 @@
+media:
+  input: static/images
+  output: /images
+
+content:
+  - name: posts
+    label: Beiträge
+    type: collection
+    path: content/posts
+    filename: "{primary}.md"
+    fields:
+      - { name: title, label: Titel, type: string, required: true }
+      - { name: date, label: Datum, type: date }
+      - { name: tags, label: Schlagwörter, type: string, list: true }
+      - { name: body, label: Text, type: rich-text }
+
+  - name: about
+    label: Über
+    type: file
+    path: content/about.md
+    fields:
+      - { name: title, label: Titel, type: string }
+      - { name: body, label: Text, type: rich-text }
