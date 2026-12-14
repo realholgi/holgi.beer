@@ -78,7 +78,7 @@
         <ALPHA>10.7</ALPHA>
         <AMOUNT>0.07428571428571429</AMOUNT>
         <USE>Dry Hop</USE>
-        <TIME>2880</TIME>
+        <TIME>5760</TIME>
         <TYPE>Both</TYPE>
         <FORM>Pellet</FORM>
       </HOP>
@@ -88,7 +88,7 @@
         <ALPHA>8.6</ALPHA>
         <AMOUNT>0.06190476190476191</AMOUNT>
         <USE>Dry Hop</USE>
-        <TIME>2880</TIME>
+        <TIME>5760</TIME>
         <TYPE>Aroma</TYPE>
         <FORM>Leaf</FORM>
       </HOP>
@@ -98,7 +98,7 @@
         <ALPHA>9.3</ALPHA>
         <AMOUNT>0.04952380952380952</AMOUNT>
         <USE>Dry Hop</USE>
-        <TIME>2880</TIME>
+        <TIME>5760</TIME>
         <TYPE>Aroma</TYPE>
         <FORM>Pellet</FORM>
       </HOP>

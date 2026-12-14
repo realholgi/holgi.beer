@@ -17,17 +17,18 @@ tags: [ "sud" ]
 - **Kochdauer:** 60 min
 - **Nachisomerisierungszeit:** 20 min
 - **Reifezeit:** 2 Wo.
-- **Status:** gebraut
+- **Status:** abgefüllt
 - **Braudatum:** 06.08.2026 16:18
+- **Abfuelldatum:** 17.08.2026 15:14
 - **SWKochbeginn:** 11.6 °P
 - **SWKochende:** 13.7 °P
 - **SWAnstellen:** 14 °P
-- **SWJungbier:** 14 °P
-- **TemperaturJungbier:** 18 °C
+- **SWJungbier:** 0 °P
+- **TemperaturJungbier:** 5 °C
 - **WuerzemengeKochbeginn:** 32.1 L
 - **WuerzemengeVorHopfenseihen:** 27 L
 - **WuerzemengeKochende:** 22.9 L
-- **JungbiermengeAbfuellen:** 23.39 L
+- **JungbiermengeAbfuellen:** 22 L
 - **Sudhausausbeute:** 55 %
 - **Verdampfungsrate:** 3 L/min
 - **Vergaerungsgrad:** 60 %
